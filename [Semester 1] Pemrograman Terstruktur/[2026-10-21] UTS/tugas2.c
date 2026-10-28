@@ -5,12 +5,12 @@ int i;
 void main(){
     for(i=1; i<=200; i++){
         if(i%4==0 && i%7==0)
-        printf("TRE ");
+            printf("TRE ");
         else if(i%7==0)
-        printf("TR ");
+            printf("TR ");
         else if(i%4==0)
-        printf("Elektronika ");
+            printf("Elektronika ");
         else
-        printf("%d ", i);
+            printf("%d ", i);
     }
 }
