@@ -1,11 +1,11 @@
 #include <stdio.h>
 int a[9]={2, 3, 4, 5, 6, 7, 8, 1, 4};
 int b[9]={1, 1, 2, 4, 3, 2, 0, 1, 1};
-int c[9], i;
+int hasil[9], i;
 
 void main(){
     for(i=0;i<9;i++){
-        c[i] = a[i] + b[i];
+        hasil[i] = a[i] + b[i];
     }
 
     printf("Matrikss A :\n");
@@ -26,7 +26,7 @@ void main(){
 
     printf("\nHasil Matriks A + B = C : \n");
     for(i=0; i<9; i++){
-        printf("%d ", c[i]);
+        printf("%d ", hasil[i]);
         if((i+1) %3 == 0){
             printf(" \n");
         }
